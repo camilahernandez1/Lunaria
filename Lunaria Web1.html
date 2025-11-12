@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunaria | Kalma Kit</title>
+
+  <!-- TIPOGRAFÍA LINDA -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* --- ESTILOS GENERALES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    body {
+      background-color: #fdf8ff;
+      color: #3a2a4a;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #d4b6ff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe6ff;
+    }
+
+    /* --- HERO --- */
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      background: linear-gradient(135deg, #fbe9ff, #fff8f2);
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      color: #7a4abf;
+      font-weight: 600;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2em;
+      color: #6a5d7b;
+    }
+
+    /* --- SOBRE NOSOTROS --- */
+    .nosotros {
+      padding: 60px 40px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .nosotros h2 {
+      color: #7a4abf;
+      font-size: 2em;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .nosotros p {
+      line-height: 1.6;
+      font-size: 1.05em;
+      color: #554b63;
+    }
+
+    /* --- BENEFICIOS --- */
+    .beneficios {
+      background-color: #fff8ff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .beneficios h2 {
+      color: #7a4abf;
+      font-size: 2em;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    .beneficio-lista {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .beneficio {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      padding: 25px;
+      transition: 0.3s;
+    }
+
+    .beneficio:hover {
+      transform: scale(1.05);
+    }
+
+    .beneficio h3 {
+      color: #7a4abf;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .beneficio p {
+      color: #5a4a68;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    /* --- PRODUCTO --- */
+    .producto {
+      max-width: 800px;
+      margin: 50px auto;
+      background-color: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 30px;
+      transition: 0.3s;
+    }
+
+    .producto:hover {
+      transform: translateY(-5px);
+    }
+
+    .producto img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      margin: 20px 0 10px;
+      color: #7a4abf;
+      font-size: 1.8em;
+      font-weight: 600;
+    }
+
+    .producto p {
+      font-size: 1em;
+      color: #5a4a68;
+      margin: 0 0 15px;
+      line-height: 1.6;
+    }
+
+    .btn-comprar {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 30px;
+      background-color: #c69cff;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-comprar:hover {
+      background-color: #a874f8;
+    }
+
+    /* --- CONTACTO --- */
+    .contacto {
+      background: linear-gradient(135deg, #fbe9ff, #fff8f2);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .contacto h2 {
+      color: #7a4abf;
+      font-size: 2em;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .contacto p {
+      color: #5a4a68;
+      font-size: 1.05em;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    .contacto a {
+      color: #7a4abf;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contacto a:hover {
+      color: #a874f8;
+    }
+
+    /* --- REDES SOCIALES --- */
+    .redes {
+      margin-top: 25px;
+    }
+
+    .redes a {
+      margin: 0 12px;
+      text-decoration: none;
+      display: inline-block;
+      width: 42px;
+      height: 42px;
+      line-height: 42px;
+      border-radius: 50%;
+      background: white;
+      color: #7a4abf;
+      font-size: 22px;
+      transition: 0.3s;
+      border: 2px solid #c69cff;
+    }
+
+    .redes a:hover {
+      background: #f6e3ff;
+      transform: scale(1.1);
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      text-align: center;
+      padding: 25px 10px;
+      background-color: #d4b6ff;
+      color: white;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="luna1.png" alt="Logo Lunaria" />
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#producto">Kalma Kit</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>🌙 Bienvenida a Lunaria</h1>
+    <p>Autocuidado, calma y armonía en un solo kit.</p>
+  </section>
+
+  <section class="nosotros" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>Lunaria</strong> creemos que el bienestar comienza desde adentro.  
+      Nuestra marca nació con la idea de crear experiencias de autocuidado únicas,  
+      combinando productos naturales, aromas suaves y diseños llenos de calma.  
+      Cada uno de nuestros kits está pensado para que dediques un momento a ti misma,  
+      para reconectar, relajarte y encontrar equilibrio entre cuerpo y mente. 🌼✨
+    </p>
+  </section>
+
+  <section class="producto" id="producto">
+    <img src="Kalma-kit.jpg" alt="Kalma Kit" />
+    <h3>Kalma Kit</h3>
+    <p>
+      Nuestro kit más especial.  
+      Incluye velas aromáticas, infusiones naturales, aceites esenciales y  
+      accesorios relajantes diseñados para reconectar con tu paz interior.  
+      Ideal para regalar o disfrutar en tus momentos de descanso.
+    </p>
+    <a href="#" class="btn-comprar">Comprar ahora</a>
+  </section>
+
+  <section class="beneficios" id="beneficios">
+    <h2>✨ Beneficios de Kalma Kit ✨</h2>
+    <div class="beneficio-lista">
+      <div class="beneficio">
+        <h3>🕯️ Relajación profunda</h3>
+        <p>Los aromas suaves y naturales te ayudan a reducir el estrés y mejorar tu descanso.</p>
+      </div>
+      <div class="beneficio">
+        <h3>🌿 Ingredientes naturales</h3>
+        <p>Seleccionamos productos orgánicos y ecológicos para cuidar tu piel y el planeta.</p>
+      </div>
+      <div class="beneficio">
+        <h3>💜 Diseño con intención</h3>
+        <p>Cada detalle del kit está pensado para inspirarte calma, amor propio y equilibrio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <h2>Contáctanos</h2>
+
+    <p>Aqui puedes encontrar nuestras redes sociales:</p>
+
+    <div class="redes">
+      <a href="https://www.instagram.com/lunaria_kit.mx?igsh=dnR0YTJveTFxbmd6" target="_blank" title="Instagram">📸</a>
+      <a href="https://www.tiktok.com/@lunaria_mx?_r=1&_t=ZS-91KAhw8d25A" target="_blank" title="TikTok">🎵</a>
+      <a href="https://x.com/LunariaMx?s=09" target="_blank" title="Twitter">🐦</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Lunaria. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
